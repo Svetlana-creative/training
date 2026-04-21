@@ -1,0 +1,10 @@
+a=input()
+b=[]
+c=""
+for i in range (len(a)):
+    if (i+1)%2==0 and (a[i].islower()==True or a[i].isspace()==True):
+        count=0
+    else:
+        b.append(a[i])
+c=''.join(b)
+print(c)
