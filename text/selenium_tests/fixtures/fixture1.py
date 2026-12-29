@@ -5,3 +5,4 @@ def func():
     def add_numbers(*args):
         return sum(args)
     return add_numbers
+

@@ -1,0 +1,1 @@
+Тест файла test_sum_args из папки tests - параметризованный, запускается в терминале pycharm командой pytest или pytest -v (в терминале предварительно укажите путь до папки с тестами)<img width="1800" height="319" alt="Скрин запуска тестов для редми" src="https://github.com/user-attachments/assets/ec23c712-1e57-4b4a-b84f-5a0c427e5294" />
