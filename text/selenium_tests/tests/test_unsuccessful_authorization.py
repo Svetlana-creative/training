@@ -11,4 +11,6 @@ def test_successful_purchase(driver: WebDriver):
     driver.find_element(*LoginPageLocators.PASSWORD_INPUT).send_keys("12345")
     driver.find_element(*LoginPageLocators.LOGIN_BUTTON).click()
     driver.implicitly_wait(10)
-    assert driver.find_element(*LoginPageLocators.ERROR_MESSAGE).text == "Epic sadface: Username and password do not match any user in this service"
+    message_error="Epic sadface: Username and password do not match any user in this service"
+    assert driver.find_element(*LoginPageLocators.ERROR_MESSAGE).text == message_error, \
+       f"Ожидаемое сообщение об ошибке {message_error} не совпадает с сообщением на экране {driver.find_element(*LoginPageLocators.ERROR_MESSAGE).text} "

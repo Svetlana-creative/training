@@ -28,4 +28,5 @@ def test_successful_purchase(driver: WebDriver):
     driver.find_element(*PlacingOrderLocators.post_code_input).send_keys("634030")
     driver.find_element(*PlacingOrderLocators.continue_button).click()
     driver.implicitly_wait(10)
-    assert driver.find_element(*PlacingOrderLocators.total_cost).text == "Total: $0.00"
+    assert driver.find_element(*PlacingOrderLocators.total_cost).text == "Total: $0.00",\
+        f"Фактическая итоговая сумма в корзине {"Total: $0.00"} не совпадает с ожидаемой {driver.find_element(*PlacingOrderLocators.total_cost).text} "

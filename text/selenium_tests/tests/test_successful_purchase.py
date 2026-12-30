@@ -23,6 +23,6 @@ def test_successful_purchase(driver: WebDriver):
     driver.implicitly_wait(10)
     driver.find_element(*PlacingOrderLocators.finish_button).click()
     driver.implicitly_wait(10)
-    assert driver.find_element(*PlacingOrderLocators.order_placed).text == "Your order has been dispatched, and will arrive just as fast as the pony can get there!"
-
-
+    delivery_text= "Your order has been dispatched, and will arrive just as fast as the pony can get there!"
+    assert driver.find_element(*PlacingOrderLocators.order_placed).text == delivery_text, \
+        f"Фактический текст сообщения об успешном завершении покупки{delivery_text} не совпадает с ожидаемым {driver.find_element(*PlacingOrderLocators.order_placed).text}"
