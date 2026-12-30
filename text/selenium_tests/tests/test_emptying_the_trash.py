@@ -1,6 +1,4 @@
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
+import time
 from selenium.webdriver.remote.webdriver import WebDriver
 from locators.locators import LoginPageLocators, ProductPageLocators, DeleteTrashLocators, PlacingOrderLocators  # Импортируем классы локаторов
 from fixtures.fixture_driver import driver
@@ -14,13 +12,15 @@ def test_successful_purchase(driver: WebDriver):
     driver.find_element(*LoginPageLocators.LOGIN_BUTTON).click()
     driver.implicitly_wait(10)
     driver.find_element(*ProductPageLocators.add_bicycle_light).click()
-    #driver.find_element(*ProductPageLocators.add_black_T_shirt).click()
+    driver.find_element(*ProductPageLocators.add_black_T_shirt).click()
     driver.find_element(*ProductPageLocators.add_to_cart).click()
     driver.implicitly_wait(10)
-    driver.find_element(*DeleteTrashLocators.del_bicycle_light).click()
-    driver.implicitly_wait(10)
-    #driver.find_element(*DeleteTrashLocators.del_black_T_shirt).click()
-    #driver.implicitly_wait(10)
+    remove_buttons = driver.find_elements(*DeleteTrashLocators.empty_trash)
+    for btn in remove_buttons:
+        if "Remove" in btn.text:
+            btn.click()
+            time.sleep(0.3)
+
     driver.find_element(*PlacingOrderLocators.button_placing_an_order).click()
     driver.implicitly_wait(10)
     driver.find_element(*PlacingOrderLocators.first_name_input).send_keys("Marina")
