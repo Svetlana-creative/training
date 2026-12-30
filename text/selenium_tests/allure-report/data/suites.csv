@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6604","Успешное оформление заказа одним товаром","tests","2026-12-30","passed","2026-12-30","","test_successful_purchase","",""
+"","1","test_sum[numbers1-3]","tests","2026-12-30","passed","2026-12-30","","test_sum_args","",""
+"","1","test_sum[numbers0-12]","tests","2026-12-30","passed","2026-12-30","","test_sum_args","",""
+"","2312","Вход с неверным логином и паролем","tests","2026-12-30","passed","2026-12-30","","test_unsuccessful_authorization","",""
+"","0","test_sum[numbers2-73]","tests","2026-12-30","passed","2026-12-30","","test_sum_args","",""
+"","7643","Добавление нескольких товаров и полная очистка корзины","tests","2026-12-30","passed","2026-12-30","","test_emptying_the_trash","",""

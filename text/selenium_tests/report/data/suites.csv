@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2313","Успешное оформление заказа одним товаром","tests","2026-12-30","passed","2026-12-30","","test_successful_purchase","",""

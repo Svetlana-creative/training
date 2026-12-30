@@ -16,9 +16,7 @@ class ProductPageLocators:
     add_to_cart = (By.CSS_SELECTOR, 'a.shopping_cart_link') # локатор кнопки корзины
 
 class DeleteTrashLocators:
-    del_bicycle_light = (By.CSS_SELECTOR, 'button#remove-sauce-labs-bike-light')  # локатор удаления из корзины велосипедного фонарика
-    del_black_T_shirt = (By.CSS_SELECTOR, 'button#remove-sauce-labs-bolt-t-shirt')  # локатор удаления из корзины черной футболки
-    del_backpack = (By.CSS_SELECTOR, 'button#remove-sauce-labs-backpack')  # локатор удаления из корзины рюкзака
+    empty_trash = (By.CSS_SELECTOR, ".cart_button")
 
 class PlacingOrderLocators:
     """Локаторы оформления заказа."""
